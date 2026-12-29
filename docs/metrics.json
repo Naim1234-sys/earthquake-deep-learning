@@ -1,0 +1,27 @@
+{
+  "last month": {
+    "rmse": 0.66,
+    "mae": 0.435,
+    "r2": 0.436
+  },
+  "average of 12 months": {
+    "rmse": 0.526,
+    "mae": 0.366,
+    "r2": 0.642
+  },
+  "ridge regression": {
+    "rmse": 0.511,
+    "mae": 0.363,
+    "r2": 0.662
+  },
+  "random forest": {
+    "rmse": 0.519,
+    "mae": 0.37,
+    "r2": 0.652
+  },
+  "CNN + BiLSTM + attention": {
+    "rmse": 0.512,
+    "mae": 0.362,
+    "r2": 0.661
+  }
+}
